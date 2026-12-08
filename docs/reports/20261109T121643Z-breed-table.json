@@ -1,0 +1,12 @@
+{
+  "report": "breed-table",
+  "written_at": "2026-11-09T12:16:43+00:00",
+  "catalog": "pakistan-breeds.json",
+  "breeds": 18,
+  "condition_sets": 432,
+  "rows": 7992,
+  "public_rows": 216,
+  "mortality": "dryad joined by breed or genotype category name (averaged)",
+  "pending_columns": [],
+  "condition_rows": 7776
+}

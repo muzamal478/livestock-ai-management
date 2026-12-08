@@ -1,0 +1,334 @@
+{
+  "version": "v20261109T121645Z",
+  "trained_at": "2026-11-09T12:16:45+00:00",
+  "seed": 20261102,
+  "feature_columns": [
+    "production_goal",
+    "housing_system",
+    "climate_class",
+    "origin_climates",
+    "temperature_mean_c",
+    "relative_humidity_mean_pct",
+    "breed_mean_suitability"
+  ],
+  "categorical_columns": [
+    "production_goal",
+    "housing_system",
+    "climate_class",
+    "origin_climates"
+  ],
+  "target_column": "suitability_score",
+  "score_scale": "suitability in 0 to 1; served score = suitability * 100",
+  "metrics": {
+    "mae": 0.0665,
+    "rmse": 0.0782
+  },
+  "eval_note": "held-out evaluation is over synthetic rows only and measures agreement with the recorded assumption rules",
+  "dataset_average_mortality": 0.1128,
+  "global_mean_suitability": 0.6953,
+  "known_species": [
+    "Chicken"
+  ],
+  "known_breeds": [
+    {
+      "breed_name": "Arbor Acres",
+      "species": "Chicken",
+      "main_use": "meat",
+      "origin_climates": [
+        "hot_humid",
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1308,
+      "mean_suitability": 0.6401,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Aseel",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid",
+        "hot_humid"
+      ],
+      "mean_mortality_rate": 0.1011,
+      "mean_suitability": 0.7871,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Cobb 500",
+      "species": "Chicken",
+      "main_use": "meat",
+      "origin_climates": [
+        "hot_humid",
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1386,
+      "mean_suitability": 0.6224,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Desi",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid",
+        "hot_humid"
+      ],
+      "mean_mortality_rate": 0.0949,
+      "mean_suitability": 0.7968,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Dokki",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.117,
+      "mean_suitability": 0.6272,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Egyptian Fayoumi",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1035,
+      "mean_suitability": 0.6507,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Fayoumi",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1036,
+      "mean_suitability": 0.6535,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Hy-Line Brown",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid",
+        "temperate"
+      ],
+      "mean_mortality_rate": 0.1084,
+      "mean_suitability": 0.6916,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "INRA Fayoumi",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1082,
+      "mean_suitability": 0.6468,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Indigenous Chicken",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid",
+        "hot_humid"
+      ],
+      "mean_mortality_rate": 0.0992,
+      "mean_suitability": 0.7883,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Leghorn",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid",
+        "temperate"
+      ],
+      "mean_mortality_rate": 0.1127,
+      "mean_suitability": 0.6896,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Lohmann Brown",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid",
+        "temperate"
+      ],
+      "mean_mortality_rate": 0.1119,
+      "mean_suitability": 0.6919,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Lyallpur Silver Black",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1079,
+      "mean_suitability": 0.6435,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Mini red",
+      "species": "Chicken",
+      "main_use": "eggs",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1166,
+      "mean_suitability": 0.6317,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "New Hampshire",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid",
+        "hot_humid"
+      ],
+      "mean_mortality_rate": 0.1198,
+      "mean_suitability": 0.7545,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Punjab Brown",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1111,
+      "mean_suitability": 0.7398,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Rhode Island Red",
+      "species": "Chicken",
+      "main_use": "dual",
+      "origin_climates": [
+        "hot_arid",
+        "hot_humid",
+        "temperate"
+      ],
+      "mean_mortality_rate": 0.1127,
+      "mean_suitability": 0.8184,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    },
+    {
+      "breed_name": "Ross 308",
+      "species": "Chicken",
+      "main_use": "meat",
+      "origin_climates": [
+        "hot_humid",
+        "hot_arid"
+      ],
+      "mean_mortality_rate": 0.1331,
+      "mean_suitability": 0.6368,
+      "climate_class_counts": {
+        "hot_arid": 288,
+        "hot_humid": 72,
+        "temperate": 72
+      },
+      "row_count": 432
+    }
+  ]
+}
